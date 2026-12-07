@@ -1,0 +1,26 @@
+[
+  {
+    "category": "Microsoft 365",
+    "title": "Add an Email Signature in Outlook",
+    "markdownFile": "outlook-signature.md",
+    "background": "email"
+  },
+  {
+    "category": "Microsoft 365",
+    "title": "Share a File in OneDrive",
+    "markdownFile": "share-onedrive.md",
+    "background": "onedrive"
+  },
+  {
+    "category": "Password & Login",
+    "title": "Reset Your Password",
+    "markdownFile": "reset-password.md",
+    "background": "password"
+  },
+  {
+    "category": "Printing",
+    "title": "Troubleshoot a Printer",
+    "markdownFile": "printer-troubleshooting.md",
+    "background": "printing"
+  }
+]
